@@ -1,0 +1,24 @@
+[
+  {
+    "name": "NAS Web UI",
+    "target": "http://192.168.1.100",
+    "type": "url",
+    "note": "home LAN only"
+  },
+  {
+    "name": "NAS SSH",
+    "target": "192.168.1.100",
+    "type": "ssh",
+    "note": "home LAN only"
+  },
+  {
+    "name": "Router",
+    "target": "http://192.168.1.1",
+    "type": "url"
+  },
+  {
+    "name": "GitHub: dotfiles",
+    "target": "https://github.com/your-username/dotfiles",
+    "type": "url"
+  }
+]

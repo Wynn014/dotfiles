@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "saved_at": "",
+  "watchdog_enabled": false,
+  "workspaces": {
+    "1": [
+      {
+        "class": "kitty",
+        "command": "kitty",
+        "count": 1,
+        "title": "kitty"
+      },
+      {
+        "class": "spotify",
+        "command": "flatpak run com.spotify.Client",
+        "count": 1,
+        "title": "Spotify"
+      },
+      {
+        "class": "google-chrome",
+        "command": "google-chrome-stable",
+        "count": 1,
+        "title": "Google Chrome"
+      },
+      {
+        "class": "grok-bot",
+        "command": "grokbot",
+        "count": 1,
+        "title": "Grok Bot"
+      },
+      {
+        "class": "org.gnome.Nautilus",
+        "command": "nautilus --new-window",
+        "count": 1,
+        "title": "Home"
+      }
+    ]
+  }
+}

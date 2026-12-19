@@ -1,0 +1,28 @@
+# Secrets and credentials
+*secret*
+*token*
+*credentials*
+*.env
+.env*
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+
+# Backups, logs, caches, temp files
+*.bak*
+*.log
+*.tmp
+*~
+__pycache__/
+*.pyc
+.cache/
+
+# Personal runtime data (use the .example.json templates instead)
+homelab-bookmarks.json
+workspace-wallpapers.json
+
+# Compiled binaries and editor clutter
+local/bin/idle-dim-watch
+*.swp
+.DS_Store

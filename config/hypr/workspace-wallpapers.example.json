@@ -1,0 +1,17 @@
+{
+  "_comment": "Per-workspace wallpapers. Keys are workspace ids; values are image paths. Unmapped workspaces cycle through 'fallback_order' deterministically: fallback_order[(ws - 1) % len]. Set update_colors true to also regenerate Caelestia's colour scheme on each switch.",
+  "wallpaper_dir": "~/Pictures/Wallpapers",
+  "update_colors": false,
+  "workspaces": {
+    "1": "~/Pictures/Wallpapers/wallpaper-1.jpg",
+    "2": "~/Pictures/Wallpapers/wallpaper-2.jpg",
+    "3": "~/Pictures/Wallpapers/wallpaper-3.png",
+    "4": "~/Pictures/Wallpapers/wallpaper-4.webp"
+  },
+  "fallback_order": [
+    "~/Pictures/Wallpapers/wallpaper-1.jpg",
+    "~/Pictures/Wallpapers/wallpaper-2.jpg",
+    "~/Pictures/Wallpapers/wallpaper-3.png",
+    "~/Pictures/Wallpapers/wallpaper-4.webp"
+  ]
+}

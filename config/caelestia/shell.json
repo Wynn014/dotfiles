@@ -1,0 +1,14 @@
+{
+  "bar": {
+    "tray": {
+      "compact": false,
+      "recolour": false
+    }
+  },
+  "appearance": {
+    "transparency": {
+      "enabled": true,
+      "base": 0.85
+    }
+  }
+}
