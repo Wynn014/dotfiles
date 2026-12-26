@@ -2,6 +2,8 @@
 
 Personal dotfiles for an Arch Linux laptop running Hyprland (Lua config) with the Caelestia Shell, plus a set of small custom Wayland utilities.
 
+Maintained by **Whinzen Ayhon** · [2026 Portfolio](https://wynn014.github.io/2026-portfolio/) · [Homelab NOC](https://github.com/Wynn014/homelab-noc)
+
 ## Stack
 
 - **OS:** Arch Linux
