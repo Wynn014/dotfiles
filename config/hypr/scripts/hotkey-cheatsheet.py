@@ -58,6 +58,7 @@ CATEGORIES = ["Apps & Tools", "Productivity & Utilities", "Media & Power",
               "Windows & Layout", "Workspaces", "System & Other"]
 
 SCRIPT_LABELS = [
+    ("arch-noc-bay", "Homelab & Arch Command Center (workspace 2)"),
     ("hotkey-cheatsheet", "Hotkey cheat-sheet"),
     ("quick-notes", "Quick-note scratchpad"),
     ("pomodoro", "Pomodoro focus timer"),
@@ -243,6 +244,8 @@ def describe(action, vars_):
         (r"toggle_special", "Toggle special workspace (scratchpad)", "Workspaces"),
         (r"window\.move\(\{\s*workspace\s*=\s*\"special", "Move window to special workspace", "Workspaces"),
         (r"window\.move\(\{\s*workspace", "Move window to workspace", "Workspaces"),
+        (r"focus\(\{\s*workspace\s*=\s*\"r-1\"", "Previous workspace (keeps Super + 1-9)", "Workspaces"),
+        (r"focus\(\{\s*workspace\s*=\s*\"r\+1\"", "Next workspace (keeps Super + 1-9)", "Workspaces"),
         (r"focus\(\{\s*workspace", "Switch workspace", "Workspaces"),
     ]
     for pat, label, cat in rules:

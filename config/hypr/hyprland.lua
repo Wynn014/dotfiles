@@ -315,6 +315,13 @@ hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:mag
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 
+-- Previous / next workspace with Super + Ctrl + Alt + Left / Right (Super + 1-9 still works)
+hl.bind(mainMod .. " + CTRL + ALT + left",  hl.dsp.focus({ workspace = "r-1" }))
+hl.bind(mainMod .. " + CTRL + ALT + right", hl.dsp.focus({ workspace = "r+1" }))
+-- Previous / next workspace with Super + Ctrl + Left / Right
+hl.bind(mainMod .. " + CTRL + left",  hl.dsp.focus({ workspace = "r-1" }))
+hl.bind(mainMod .. " + CTRL + right", hl.dsp.focus({ workspace = "r+1" }))
+
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
@@ -478,3 +485,12 @@ hl.bind(mainMod .. " + Page_Down", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/s
 
 -- Lock screen (Caelestia Shell): Super + L
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("caelestia shell lock lock"))
+
+-- Homelab & Arch Command Center on workspace 2 (workspace 1 = Main)
+-- Super + Alt + 2 opens or focuses the unified Command Center on workspace 2
+hl.bind(mainMod .. " + ALT + 2", hl.dsp.exec_cmd("$HOME/.local/bin/homelab-ops/arch-noc-bay.sh"))
+hl.window_rule({
+    name      = "command-center",
+    match     = { title = "^Command Center$" },
+    workspace = "2",
+})
